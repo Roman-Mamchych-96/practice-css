@@ -1,1 +1,113 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
+.people {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding-top: 48px; 
+  justify-items: center; 
+  row-gap: 40px;
+  column-gap: 30px;
+
+  &_person {
+  width: 200px;
+
+  &_photo {
+  position: relative;
+  display: inline-block;
+
+}
+}
+}
+
+// .photo {
+// position: relative;
+// display: inline-block;
+// }
+
+// .person {
+// width: 200px;
+// }
+
+img {
+  height: 200px;
+  width: 200px;
+  border-radius: 90px;
+}
+
+.rank {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  transform: translateY(-50%);
+  top: 50%;
+  right: 10px;
+  background-color: #fff;
+  border-radius: 50%;
+  color: #800000;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.name {
+font-size: 20px;
+font-weight: 700;
+line-height: 100%;
+color: #2F4F4F;
+}
+
+.sport {
+  display: none;
+}
+
+.pay {
+  display: none;
+}
+
+.details {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+@media (min-width: 500px) {
+  .peolpe {
+    grid-template-columns: repeat(1fr 1fr);
+  }
+}
+
+@media (min-width: 750px) {
+  .people {
+    padding-left: 160px;
+    padding-right: 160px;
+  }
+}
+
+@media (min-width: 1000px) {
+  .people {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
+@media (min-width: 1500px) {
+  .people {
+  padding-left: 30px;
+  padding-right: 30px;
+  }
+}
+
+.person:hover {
+  background-color: #EEEEEE;
+}
+
+img:hover {
+  border-radius: 12px;
+}
